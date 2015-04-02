@@ -1,4 +1,12 @@
-* Welcome to the Wiki page!
+* [[ Home | Home ]]
 
-This wiki page is still empty, so... feel free to add information for the sake of the developpers.
+## 1. Downloads
 
+0. [[ Git Tools | Download Git Tools ]]
+0. [[ Atmel | Download Atmel ]]
+0. [[ QGroundControl | Download QGroundcontrol ]]
+0. [[ Firwmare | Download Firmware ]]
+
+## 2. First Steps
+0. [[ Setup on Linux | First Steps Setup on Linux ]]
+0. [[ Flash autopilot | First steps Flashing the autopilot ]]
