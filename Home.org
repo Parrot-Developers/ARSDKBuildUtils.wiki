@@ -1,3 +1,4 @@
-* Welcome to the ARSDKBuildUtils wiki!
+* Welcome to the Wiki page!
 
-This wiki page is still empty, so... feel free to add information for the sake of the developpers
+This wiki page is still empty, so... feel free to add information for the sake of the developpers.
+
