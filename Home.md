@@ -1,2 +1,2 @@
-Welcome the the Wiki!
+# Welcome the the Wiki!
 
